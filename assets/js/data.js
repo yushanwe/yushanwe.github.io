@@ -66,7 +66,7 @@ const SITE = {
 const PROJECTS = [
   {
     slug: "atmaker",
-    title: "[Accepted by CHI 2027] ATMaker",
+    title: "[Accepted to CHI 2027] ATMaker",
     status: "accepted",
     tagline: "Empowering blind and low-vision users to create personalized visual assistance through conversational AI.",
     image: "figures/sure_cover.png",
@@ -76,11 +76,11 @@ const PROJECTS = [
     note: "🏆 ProgramAT++, a project that preceded ATMaker, won the People’s Choice Best Demo Award at UIST 2026!",
     noteLink: "https://uist.acm.org/2026/awards/",
     noteAward: true,
+    notePaper: "https://dl.acm.org/doi/10.1145/3830397.3842457",
+    notePaperLabel: "Demo Paper Link",
     tags: ["Human-AI Interaction", "Accessibility", "Agentic AI", "Multimodal AI"],
     year: "",
-    links: [
-      { label: "Paper", href: "https://dl.acm.org/doi/10.1145/3830397.3842457" },
-    ],
+    links: [],
     detail: false,
   },
   {
@@ -173,6 +173,38 @@ const FEATURED_PROJECTS = [
     videoLabel: "Play the EnSight application demonstration",
     links: [
       { label: "GitHub", href: "https://github.com/yushanwe/ensight_sure" },
+    ],
+  },
+  {
+    title: "Placeholder Report Title 1",
+    tagline: "Placeholder one-line description of this report project.",
+    context: "Course / Lab | Team or Individual",
+    highlights: [
+      "Placeholder highlight one.",
+      "Placeholder highlight two.",
+      "Placeholder highlight three.",
+    ],
+    role: "Placeholder role description.",
+    tags: ["Report", "Placeholder Tag"],
+    poster: "figures/report1-cover.jpg",
+    links: [
+      { label: "Report", href: "documents/report1.pdf" },
+    ],
+  },
+  {
+    title: "Placeholder Report Title 2",
+    tagline: "Placeholder one-line description of this report project.",
+    context: "Course / Lab | Team or Individual",
+    highlights: [
+      "Placeholder highlight one.",
+      "Placeholder highlight two.",
+      "Placeholder highlight three.",
+    ],
+    role: "Placeholder role description.",
+    tags: ["Report", "Placeholder Tag"],
+    poster: "figures/report2-cover.jpg",
+    links: [
+      { label: "Report", href: "documents/report2.pdf" },
     ],
   },
 ];
