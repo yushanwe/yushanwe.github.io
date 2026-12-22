@@ -69,6 +69,19 @@ a:hover { text-decoration-thickness: 2px; }
 .pcard__desc, .pcard__role { color: var(--ink-soft); font-size: .93rem; }
 .pcard__role { margin-bottom: .9rem; padding-left: .75rem; border-left: 2px solid var(--blue); }
 .pcard__note { margin: -.15rem 0 .9rem; padding: .55rem .7rem; background: var(--blue-pale); color: var(--blue-dark); font-size: .88rem; }
+.pcard__status--accepted {
+  display: inline-block;
+  margin-right: .35rem;
+  padding: .1rem .45rem;
+  background: #e6f4ea;
+  color: #1e7b3c;
+  border: 1px solid #b7dfc4;
+  border-radius: 3px;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  vertical-align: .05em;
+}
 .tags { margin-bottom: .85rem; }
 .linkrow { display: flex; flex-wrap: wrap; gap: .9rem; align-items: center; }
 .linkrow a { font-size: .86rem; font-weight: 600; text-decoration: none; }

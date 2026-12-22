@@ -66,7 +66,8 @@ const SITE = {
 const PROJECTS = [
   {
     slug: "atmaker",
-    title: "[Submitted to CHI 2027] ATMaker",
+    title: "[Accepted by CHI 2027] ATMaker",
+    status: "accepted",
     tagline: "Empowering blind and low-vision users to create personalized visual assistance through conversational AI.",
     image: "figures/sure_cover.png",
     imageAlt: "ATMaker conversational authoring workflow shown across mobile tool creation and use interfaces.",
@@ -77,7 +78,9 @@ const PROJECTS = [
     noteAward: true,
     tags: ["Human-AI Interaction", "Accessibility", "Agentic AI", "Multimodal AI"],
     year: "",
-    links: [],
+    links: [
+      { label: "Paper", href: "https://dl.acm.org/doi/10.1145/3830397.3842457" },
+    ],
     detail: false,
   },
   {

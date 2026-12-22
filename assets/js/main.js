@@ -87,9 +87,15 @@
     ]
       .filter(Boolean)
       .join("");
+    const rawTitle = esc(p.title);
     const titleInner = p.detail
-      ? `<a href="project.html?p=${encodeURIComponent(p.slug)}">${esc(p.title)}</a>`
-      : esc(p.title);
+      ? `<a href="project.html?p=${encodeURIComponent(p.slug)}">${rawTitle}</a>`
+      : p.status === "accepted"
+      ? rawTitle.replace(
+          /\[Accepted to CHI 2027\]/,
+          (m) => `<span class="pcard__status pcard__status--accepted">${m.slice(1, -1)}</span>`
+        )
+      : rawTitle;
 
     return `
       <article class="pcard${p.image ? "" : " pcard--text"} reveal">
