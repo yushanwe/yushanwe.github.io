@@ -175,38 +175,38 @@ const FEATURED_PROJECTS = [
       { label: "GitHub", href: "https://github.com/yushanwe/ensight_sure" },
     ],
   },
-  {
-    title: "Placeholder Report Title 1",
-    tagline: "Placeholder one-line description of this report project.",
-    context: "Course / Lab | Team or Individual",
-    highlights: [
-      "Placeholder highlight one.",
-      "Placeholder highlight two.",
-      "Placeholder highlight three.",
-    ],
-    role: "Placeholder role description.",
-    tags: ["Report", "Placeholder Tag"],
-    poster: "figures/report1-cover.jpg",
-    links: [
-      { label: "Report", href: "documents/report1.pdf" },
-    ],
-  },
-  {
-    title: "Placeholder Report Title 2",
-    tagline: "Placeholder one-line description of this report project.",
-    context: "Course / Lab | Team or Individual",
-    highlights: [
-      "Placeholder highlight one.",
-      "Placeholder highlight two.",
-      "Placeholder highlight three.",
-    ],
-    role: "Placeholder role description.",
-    tags: ["Report", "Placeholder Tag"],
-    poster: "figures/report2-cover.jpg",
-    links: [
-      { label: "Report", href: "documents/report2.pdf" },
-    ],
-  },
+  // {
+  //   title: "Placeholder Report Title 1",
+  //   tagline: "Placeholder one-line description of this report project.",
+  //   context: "Course / Lab | Team or Individual",
+  //   highlights: [
+  //     "Placeholder highlight one.",
+  //     "Placeholder highlight two.",
+  //     "Placeholder highlight three.",
+  //   ],
+  //   role: "Placeholder role description.",
+  //   tags: ["Report", "Placeholder Tag"],
+  //   poster: "figures/report1-cover.jpg",
+  //   links: [
+  //     { label: "Report", href: "documents/report1.pdf" },
+  //   ],
+  // },
+  // {
+  //   title: "Placeholder Report Title 2",
+  //   tagline: "Placeholder one-line description of this report project.",
+  //   context: "Course / Lab | Team or Individual",
+  //   highlights: [
+  //     "Placeholder highlight one.",
+  //     "Placeholder highlight two.",
+  //     "Placeholder highlight three.",
+  //   ],
+  //   role: "Placeholder role description.",
+  //   tags: ["Report", "Placeholder Tag"],
+  //   poster: "figures/report2-cover.jpg",
+  //   links: [
+  //     { label: "Report", href: "documents/report2.pdf" },
+  //   ],
+  // },
 ];
 
 // Reserved for future project entries; these are intentionally not rendered yet.
